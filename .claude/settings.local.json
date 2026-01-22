@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//e/Projects/2025/Food-Manager/**)",
+      "Bash(mvn compile:*)",
+      "Bash(\"C:\\\\Users\\\\anjan\\\\.maven\\\\maven-3.9.12\\\\bin\\\\mvn\" compile -q)"
+    ]
+  }
+}
