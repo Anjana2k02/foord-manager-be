@@ -1,0 +1,39 @@
+# Git
+.git
+.gitignore
+
+# IDE
+.idea
+.vscode
+*.iml
+
+# Build output
+target/
+
+# Logs
+*.log
+logs/
+
+# Environment files (don't include secrets in image)
+.env
+.env.*
+!.env.example
+
+# Docker files (not needed inside container)
+docker-compose*.yml
+Dockerfile*
+
+# Documentation
+*.md
+docs/
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+Jenkinsfile
+
+# Test files
+src/test/
+
+# Local configuration
+*.local.*
